@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSAA 2026 · What the * is Going On — Session Picker</title>
+<meta name="description" content="Unofficial guide to the Cultural Studies Association of Australasia Conference 2026 (UTS, 8–10 Dec): browse every panel, read abstracts, pick your sessions and share your schedule.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Jost:wght@400;500;600;700&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="side-tag" aria-hidden="true">WHAT THE *<br>IS GOING ON</div>
+
+<header class="cover">
+  <div class="cover-top">
+    <div class="uts">UTS</div>
+    <div class="cover-grid">
+      <div>
+        <h1>What the * is Going On:</h1>
+        <p class="sub">Rethinking Cultural Studies<br>in Times of Crisis</p>
+        <p class="dates"><b>Prefix Day:</b> December 7<br><b>Conference:</b> December 8–10<br>University of Technology Sydney</p>
+      </div>
+      <div class="assoc">Cultural Studies<br>Association of Australasia<br>Conference 2026<span class="csaa">csaa</span></div>
+    </div>
+  </div>
+  <div class="cover-img" role="img" aria-label="Conference cover artwork"></div>
+  <p class="credit">Cover: Sara Oscar, /imagine a hyperrealistic photograph of a pregnant Thai woman, tall woman in suit, falling luggage, chaos, airport parking lot, theatrical gestures, falling – scale 1:1, quality 1, 2023, image generated with Midjourney</p>
+</header>
+
+<nav class="nav" id="nav">
+  <a href="#schedule">Schedule</a>
+  <a href="#keynotes">Keynotes</a>
+  <a href="#plenaries">Plenaries</a>
+  <a href="#events">Events</a>
+  <a href="#info">Info &amp; Map</a>
+  <a href="#mypicks" class="picks-link">My picks <span id="pickCount">0</span></a>
+</nav>
+
+<main>
+  <section id="schedule" class="sec">
+    <h2 class="block">Full Program</h2>
+    <div class="card intro">
+      <p><b>How to use:</b> pick a day, open a parallel slot, read the papers &amp; abstracts, then hit <b>★ Pick</b> on the panel you want (one per slot). Your picks are saved in this browser — use <b>My picks → Share</b> to send your plan to friends.</p>
+      <div class="searchrow">
+        <input id="q" type="search" placeholder="Search titles, presenters, abstracts… e.g. AI, queer, China, archive" autocomplete="off">
+        <span id="hits"></span>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="daytabs" id="daytabs" role="tablist"></div>
+    <div id="day"></div>
+  </section>
+
+  <section id="keynotes" class="sec">
+    <h2 class="block">Keynotes</h2>
+    <div id="keynoteList"></div>
+  </section>
+
+  <section id="plenaries" class="sec">
+    <h2 class="block">Plenary Sessions</h2>
+    <div id="plenaryList"></div>
+  </section>
+
+  <section id="events" class="sec">
+    <h2 class="block">Special Additional Events</h2>
+    <div class="card">
+      <h3>Welcome drinks</h3>
+      <p><b>Tuesday 8 December 5:50pm, Abercrombie Hotel rooftop</b><br>Please register on arrival for your drinks vouchers.</p>
+      <h3>Book launches</h3>
+      <p><b>Wednesday 9 December 12pm, CB11.00.405</b></p>
+      <ul>
+        <li>Australian Queer Screens: Diversity and Social Change in Film and TV (Authors: Rob Cover, Whitney Monaghan, Stuart Richards, Scott McKinnon, Tinonee Pym)</li>
+        <li>Digital Romance and Intimacy Transformations among Chinese Rural Migrant Labourers (Authors: Tingting Liu, Chris K. K. Tan)</li>
+        <li>Interdisciplinarity and the Modern Paradox: Chaos across History, Philosophy, and Science (Author: Fiona Druitt)</li>
+      </ul>
+      <h3>Film screening</h3>
+      <p><b>Wednesday 9 December 5:45pm, CB11.00.405</b><br>FILM: <i>All Shall Be Well</i><br>Presented by Denise Tang with Lin Song, Tingting Liu.</p>
+    </div>
+  </section>
+
+  <section id="info" class="sec">
+    <h2 class="block">Info &amp; Map</h2>
+    <div class="card">
+      <p>CSAA keynotes, food and registration are taking place in <b>Building 11, level 00</b>. Parallel sessions will take place across <b>Building 11 and Building 10</b>.</p>
+      <p class="rooms">Room codes: <b>CB10.07.1xx</b> = Building 10, level 7 · <b>CB10.02.xxx</b> = Building 10, level 2 · <b>CB11.00.405</b> = Building 11, level 00 (keynote room / Parallel Room 8)</p>
+      <a href="assets/map.jpg" target="_blank" rel="noopener"><img src="assets/map.jpg" alt="Map of UTS – preferred paths around campus" class="map"></a>
+      <h3>Essential information</h3>
+      <ul>
+        <li>Wifi: Network <b>UTS-Guest</b> — access code is in the printed program</li>
+        <li>Security at UTS: 1800 249 559 (or dial 6 from any UTS phone)</li>
+        <li>IT and Audiovisual Support: 9514 2222 (or dial 2222 from any UTS phone)</li>
+        <li>Emergency: 000</li>
+      </ul>
+      <h3>Public transport</h3>
+      <p>Nearest train station: Central. Bus, Metro and light rail lines all converge at Central station. Buses to and from the Sydney CBD also run along Broadway, past the UTS main entrance.</p>
+      <h3>Acknowledgement of Country</h3>
+      <p>UTS respectfully acknowledges that our main campus is located on the Country of the Gadigal. The Gadigal have cared for their community, land and waters for thousands of generations, based on their deep knowledge of their Country. UTS also has facilities on the lands of Bidjigal, Dharug and Gamaygal. We pay our respects to their Ancestors, their Elders and acknowledge their ongoing status as the First Peoples of this land. Sovereignty has never been ceded.</p>
+    </div>
+  </section>
+
+  <section id="mypicks" class="sec">
+    <h2 class="block">My Picks</h2>
+    <div class="card">
+      <div id="sharedBanner" class="shared" hidden></div>
+      <div id="pickList"></div>
+      <div class="pickbtns">
+        <button id="shareBtn" class="btn">Share my picks (copy link)</button>
+        <button id="clearBtn" class="btn ghost">Clear all</button>
+        <span id="shareMsg"></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wtigo">W H A T &nbsp;T H E &nbsp;* &nbsp;I S &nbsp;G O I N G &nbsp;O N</div>
+  <p>Unofficial attendee guide built from the CSAA 2026 Conference Program and Abstract Booklet (versions of 3 Dec 2026). Always check the official program for last-minute changes.</p>
+</footer>
+
+<div id="modal" class="modal" hidden><div class="modal-inner"><button class="x" aria-label="Close">×</button><div id="modalBody"></div></div></div>
+
+<script src="sessions.js"></script>
+<script src="program.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
